@@ -4,7 +4,7 @@ import sqlite3
 # =========================
 # EXTRACT
 # =========================
-df = pd.read_csv("../data/raw_shipments.csv")
+df = pd.read_csv("data/raw_shipments.csv")
 
 print("Dados brutos:")
 print(df.head())
@@ -35,7 +35,7 @@ print(df.head())
 # LOAD
 # =========================
 
-conn = sqlite3.connect("../logistics.db")
+conn = sqlite3.connect("logistics.db")
 
 df.to_sql("shipments", conn, if_exists="replace", index=False)
 

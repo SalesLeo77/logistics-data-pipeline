@@ -1,0 +1,19 @@
+# Ambiente virtual
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Visual Studio
+.vs/
+
+# Banco de dados
+*.db
+
+# Arquivos temporários
+*.log
+
